@@ -862,6 +862,10 @@ T+10:00 CERT-In incident report auto-generated ✅
 
 **CyberShield AI**— Built for ET AI Hackathon 2026, Problem Statement 7
 
+| Name | Role |
+|------|------|
+| **Neha Matre** | Author & Developer |
+
 > *Protecting India's Critical National Infrastructure through the power of AI*
 
 ---

@@ -2,6 +2,8 @@
 CyberShield AI — Playbook Library (AIRO Module)
 50+ incident response playbook templates bootstrapped from CISA playbook library
 and NIST SP 800-61 Rev.2 incident handling guidance.
+
+@author: Neha Matre
 """
 
 PLAYBOOKS = [
