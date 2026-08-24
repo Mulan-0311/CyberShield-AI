@@ -17,6 +17,8 @@
 
 ### AI-Powered Cyber Resilience Platform for India's Critical National Infrastructure
 
+**Website:** [https://cyber-shield-ai-topaz.vercel.app](https://cyber-shield-ai-topaz.vercel.app)
+
 **ET AI Hackathon 2026 · Problem Statement 7 · Team Submission**
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
